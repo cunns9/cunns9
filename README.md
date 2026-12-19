@@ -9,7 +9,7 @@
 ## Featured project
 
 ### [People-Detection Safety Stop for Site Vehicles](https://github.com/cunns9/rc-truck-sdr-dashboard)
-A camera (YOLO person detection) and an ultrasonic sensor stop an RC construction truck when a person comes within 6 ft. **Finding so far: the two sensors cover each other's blind spots.** The camera sees people at 3–7 ft that the ultrasonic sensor misses, and the sensor catches people at 1 ft that the camera can't recognise.
+A camera (YOLO person detection) and an ultrasonic sensor stop an RC construction truck when a person comes within 6 ft. **Finding so far: the two sensors cover each other's blind spots.** The camera sees people at 5–6 ft that the ultrasonic sensor misses, and the sensor catches people at 1 ft that the camera can't recognise.
 *Python · YOLO · Jupyter · ESP32 / Arduino · HackRF SDR* · Final project, Mathematics for Data Science (FAU)
 
 ## More work
