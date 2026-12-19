@@ -3,7 +3,7 @@
 **Data science student with 10+ years in operations. On a fast-paced casino floor I rearrange schedules to fill gaps and keep coverage; in the lab I build systems that collect data and test whether they work.**
 
 - **Operations:** I schedule staff and supervise the floor in a busy casino, filling gaps and keeping every table covered.
-- **Build and test:** I built a people-detection safety stop (camera + ultrasonic sensor) and tested it in a shuffled 80-trial experiment.
+- **Build and test:** I built a people-detection safety stop (camera + ultrasonic sensor) and designed a shuffled 80-trial experiment to test it, with pilot trials and a live demo.
 - **Systems:** I design and use my own productivity system (a "Life OS") to run work, school and goals.
 
 ## Featured project
